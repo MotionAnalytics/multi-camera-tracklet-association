@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+
+# Tests / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Local outputs (Stage 1 writes outside the repo by default, but allow opt-in)
+outputs/
+logs/
+
+# Local run state (helper files written by long-running embed/rank launches)
+.last_*
+*.log
+*.log.err
